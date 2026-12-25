@@ -2,9 +2,8 @@ import { NextResponse } from "next/server";
 import { fastScanAvailability } from "@/lib/fastscan";
 
 export const runtime = "nodejs";
-export const maxDuration = 300;
-export const dynamic = "force-static";
-export const revalidate = 3600;
+export const maxDuration = 60;
+export const dynamic = "force-dynamic";
 
 const MAX_COUNT = 1000;
 const MAX_CONCURRENCY = 100;
